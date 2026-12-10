@@ -38,13 +38,13 @@ assets = [
 [dependencies]
 directories = "6.0.0"
 rusty-lines = { version = "0.3.1", path = "../rusty-lines" }
-serde = "1.0.214"
-serde_json = "1.0.132"
-thiserror = "2.0.0"
-tracing = "0.1.40"
-tracing-appender = "0.2.3"
+serde = "1.0.230"
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+tracing = "0.1.44"
+tracing-appender = "0.2.5"
 tracing-log = "0.2.0"
-tracing-subscriber = { version = "0.3.18", features = [
+tracing-subscriber = { version = "0.3.23", features = [
   "env-filter",
   "local-time",
 ] }

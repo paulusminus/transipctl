@@ -8,9 +8,9 @@ repository.workspace = true
 version = "0.3.4"
 
 [dependencies]
-regex = "1.11.1"
+regex = "1.13.2"
 rustyline = { version = "19.0.0", features = ["derive"] }
-tracing = "0.1.40"
+tracing = "0.1.44"
 
 [dev-dependencies]
 itertools = "0.15.0"
