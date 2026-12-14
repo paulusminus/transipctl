@@ -13,7 +13,7 @@ rustyline = { version = "19.0.0", features = ["derive"] }
 tracing = "0.1.44"
 
 [dev-dependencies]
-itertools = "0.15.0"
+itertools = "0.16.0"
 
 [lints]
 workspace = true
